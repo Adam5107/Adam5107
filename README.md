@@ -18,4 +18,5 @@ Currently working toward the **Hack The Box CPTS** (Certified Penetration Testin
 
 ## 📫 Find me
 
+- LinkedIn: [Adam El Asri](https://www.linkedin.com/in/adam-el-asri/)
 - GitHub: [@Adam5107](https://github.com/Adam5107)
