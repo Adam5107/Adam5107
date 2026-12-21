@@ -7,7 +7,8 @@ CTF player with **APT212** since August 2026, and currently working toward the *
 
 - **2nd place** at the **SECORA Club CTF**.
 - **HTB Academy**: completed the **Web Penetration Tester** path, Level 50, **Professional** rank (badge held by 0.34% of users).
-- **PortSwigger Web Security Academy**: 135+ labs across 13 topics, including **30/30 XSS** labs.
+- **PortSwigger Web Security Academy**: 135+ labs across 13 topics.
+- **Codex Hackathon Berkane** (Dec 2026): built [StudyLens](https://github.com/studylens-team/studylens) with my team.
 - **Miathon03**: my first hackathon.
 
 ## 🔭 Projects
