@@ -1,7 +1,14 @@
 # Hi, I'm Adam 👋
 
-Second-year university student in Morocco, into **pentesting and web security**.
-Currently working toward the **Hack The Box CPTS** (Certified Penetration Testing Specialist) certification.
+Second-year engineering student at **ENIADB** (Engineer's degree in Information Technology, 2025-2030) in Morocco, into **pentesting and web security**.
+CTF player with **APT212** since August 2026, and currently working toward the **Hack The Box CPTS** (Certified Penetration Testing Specialist) certification.
+
+## 🏆 Highlights
+
+- **2nd place** at the **SECORA Club CTF**.
+- **HTB Academy**: completed the **Web Penetration Tester** path, Level 50, **Professional** rank (badge held by 0.34% of users).
+- **PortSwigger Web Security Academy**: 135+ labs across 13 topics, including **30/30 XSS** labs.
+- **Miathon03**: my first hackathon.
 
 ## 🔭 Projects
 
@@ -15,6 +22,13 @@ Currently working toward the **Hack The Box CPTS** (Certified Penetration Testin
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Web security](https://img.shields.io/badge/Web%20security-pentesting-111111?logo=hackthebox&logoColor=9FEF00)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?logo=burpsuite&logoColor=white)
+![OWASP Top 10](https://img.shields.io/badge/OWASP-Top%2010-000000?logo=owasp&logoColor=white)
+![SQL Injection](https://img.shields.io/badge/SQL%20Injection-4479A1?logo=mysql&logoColor=white)
+![XSS](https://img.shields.io/badge/XSS-F7DF1E?logo=javascript&logoColor=black)
+![Access Control](https://img.shields.io/badge/Access%20Control-6E40C9?logo=letsencrypt&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?logo=gnubash&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-0A66C2?logo=cisco&logoColor=white)
 
 ## 📫 Find me
 
