@@ -1,6 +1,6 @@
 # Hi, I'm Adam 👋
 
-Second-year engineering student at **ENIADB** (Engineer's degree in Information Technology, 2025-2030) in Morocco, into **pentesting and web security**.
+Second-year preparatory engineering student at **ENIADB** in Morocco, into **pentesting and web security**.
 CTF player with **APT212** since August 2026, and currently working toward the **Hack The Box CPTS** (Certified Penetration Testing Specialist) certification.
 
 ## 🏆 Highlights
